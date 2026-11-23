@@ -1,0 +1,12 @@
+<link rel="stylesheet" href="{{ asset('assets-user/css/bootstrap.min.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets-user/css/owl.carousel.min.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets-user/css/magnific-popup.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets-user/css/font-awesome.min.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets-user/css/themify-icons.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets-user/css/nice-select.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets-user/css/flaticon.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets-user/css/gijgo.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets-user/css/animate.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets-user/css/slicknav.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets-user/css/style.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets-user/css/custom.css') }}">

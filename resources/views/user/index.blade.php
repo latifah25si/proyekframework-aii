@@ -10,18 +10,7 @@
 
     <link rel="shortcut icon" type="image/x-icon" href="{{ asset('assets-user/img/favicon.png') }}">
 
-    <!-- CSS here -->
-    <link rel="stylesheet" href="{{ asset('assets-user/css/bootstrap.min.css') }}">
-    <link rel="stylesheet" href="{{ asset('assets-user/css/owl.carousel.min.css') }}">
-    <link rel="stylesheet" href="{{ asset('assets-user/css/magnific-popup.css') }}">
-    <link rel="stylesheet" href="{{ asset('assets-user/css/font-awesome.min.css') }}">
-    <link rel="stylesheet" href="{{ asset('assets-user/css/themify-icons.css') }}">
-    <link rel="stylesheet" href="{{ asset('assets-user/css/nice-select.css') }}">
-    <link rel="stylesheet" href="{{ asset('assets-user/css/flaticon.css') }}">
-    <link rel="stylesheet" href="{{ asset('assets-user/css/gijgo.css') }}">
-    <link rel="stylesheet" href="{{ asset('assets-user/css/animate.css') }}">
-    <link rel="stylesheet" href="{{ asset('assets-user/css/slicknav.css') }}">
-    <link rel="stylesheet" href="{{ asset('assets-user/css/style.css') }}">
+    @include('user.partials.css')
 </head>
 
 <body>
@@ -90,46 +79,43 @@
             <div class="row justify-content-center ">
                 <div class="col-lg-7 col-md-10">
                     <div class="section_title text-center mb-95">
-                        <h3>Layanan Kami untuk Anabul</h3>
-                        <p>Perawatan menyeluruh dengan dokter hewan berpengalaman dan fasilitas nyaman untuk
-                            menjaga
-                            kesehatan hewan kesayangan Anda.</p>
+                        <h3>Layanan Terbaik untuk Sahabat Setia Anda</h3>
+                        <p>Didukung oleh dokter hewan berpengalaman dan fasilitas yang nyaman untuk memastikan kesehatan
+                            serta kebersihan anabul kesayangan Anda.</p>
                     </div>
                 </div>
             </div>
             <div class="row justify-content-center">
-                <div class="col-lg-4 col-md-6">
-                    <div class="single_service">
+                <div class="col-lg-4 col-md-6 d-flex align-items-stretch mb-4">
+                    <div class="single_service" style="height: 100%; width: 100%; border: 1px solid #138477;">
                         <div class="service_thumb service_icon_bg_1 d-flex align-items-center justify-content-center">
                             <div class="service_icon">
                                 <img src="{{ asset('assets-user/img/service/service_icon_1.png') }}" alt="">
                             </div>
                         </div>
                         <div class="service_content text-center">
-                            <h3>Pemeriksaan & Vaksinasi</h3>
-                            <p>Konsultasi kesehatan rutin, diagnosa penyakit, serta vaksinasi lengkap untuk
-                                mencegah
-                                virus berbahaya.</p>
+                            <h3>Layanan Medis & Dokter Hewan</h3>
+                            <p>Pemeriksaan kesehatan menyeluruh, konsultasi dokter hewan, diagnosa akurat, serta
+                                penanganan medis yang tepat untuk anabul Anda.</p>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-4 col-md-6">
-                    <div class="single_service active">
+                <div class="col-lg-4 col-md-6 d-flex align-items-stretch mb-4">
+                    <div class="single_service active" style="height: 100%; width: 100%; border: 1px solid #138477;">
                         <div class="service_thumb service_icon_bg_1 d-flex align-items-center justify-content-center">
                             <div class="service_icon">
                                 <img src="{{ asset('assets-user/img/service/service_icon_2.png') }}" alt="">
                             </div>
                         </div>
                         <div class="service_content text-center">
-                            <h3>Pet Hotel & Penitipan</h3>
-                            <p>Penitipan anabul yang aman, bersih, dan terawasi langsung oleh tim medis
-                                selama Anda
-                                bepergian.</p>
+                            <h3>Vaksinasi</h3>
+                            <p>Pemberian vaksinasi rutin dan lengkap untuk membangun kekebalan tubuh serta melindungi
+                                anabul dari berbagai virus berbahaya.</p>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-4 col-md-6">
-                    <div class="single_service">
+                <div class="col-lg-4 col-md-6 d-flex align-items-stretch mb-4">
+                    <div class="single_service" style="height: 100%; width: 100%; border: 1px solid #138477;">
                         <div class="service_thumb service_icon_bg_1 d-flex align-items-center justify-content-center">
                             <div class="service_icon">
                                 <img src="{{ asset('assets-user/img/service/service_icon_3.png') }}" alt="">
@@ -137,9 +123,8 @@
                         </div>
                         <div class="service_content text-center">
                             <h3>Grooming & Perawatan</h3>
-                            <p>Perawatan kebersihan bulu, mandi sehat, potong kuku, dan pembersihan telinga
-                                agar anabul
-                                tetap segar.</p>
+                            <p>Perawatan kebersihan menyeluruh mulai dari mandi sehat, perawatan bulu, potong kuku,
+                                hingga pembersihan telinga agar anabul selalu segar.</p>
                         </div>
                     </div>
                 </div>
@@ -176,58 +161,6 @@
         </div>
     </div>
     <!-- pet_care_area_end  -->
-
-    <!-- adapt_area_start  -->
-    <div class="adapt_area">
-        <div class="container">
-            <div class="row justify-content-between align-items-center">
-                <div class="col-lg-5">
-                    <div class="adapt_help">
-                        <div class="section_title">
-                            <h3><span>We need your</span>
-                                help Adopt Us</h3>
-                            <p>Lorem ipsum dolor sit , consectetur adipiscing elit, sed do iusmod tempor
-                                incididunt ut
-                                labore et dolore magna aliqua. Quis ipsum suspendisse ultrices.</p>
-                            <a href="#" class="boxed-btn3">Contact Us</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-6">
-                    <div class="adapt_about">
-                        <div class="row align-items-center">
-                            <div class="col-lg-6 col-md-6">
-                                <div class="single_adapt text-center">
-                                    <img src="{{ asset('assets-user/img/adapt_icon/1.png') }}" alt="">
-                                    <div class="adapt_content">
-                                        <h3 class="counter">452</h3>
-                                        <p>Pets Available</p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-6 col-md-6">
-                                <div class="single_adapt text-center">
-                                    <img src="{{ asset('assets-user/img/adapt_icon/3.png') }}" alt="">
-                                    <div class="adapt_content">
-                                        <h3><span class="counter">52</span>+</h3>
-                                        <p>Pets Available</p>
-                                    </div>
-                                </div>
-                                <div class="single_adapt text-center">
-                                    <img src="{{ asset('assets-user/img/adapt_icon/2.png') }}" alt="">
-                                    <div class="adapt_content">
-                                        <h3><span class="counter">52</span>+</h3>
-                                        <p>Pets Available</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- adapt_area_end  -->
 
     <!-- testmonial_area_start  -->
     <div class="testmonial_area">
@@ -294,12 +227,12 @@
     <div class="team_area">
         <div class="container">
             <div class="row justify-content-center ">
-                <div class="col-lg-6 col-md-10">
+                <div class="col-lg-6 col-md-12">
                     <div class="section_title text-center mb-95">
-                        <h3>Our Team</h3>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-                            incididunt ut
-                            labore et dolore magna.</p>
+                        <h3>Dokter & Tenaga Ahli</h3>
+                        <p>Ditangani langsung oleh dokter hewan bersertifikat dan tim perawat berpengalaman yang siap
+                            merawat
+                            kesehatan serta kenyamanan anabul Anda dengan penuh kasih sayang.</p>
                     </div>
                 </div>
             </div>
@@ -311,8 +244,8 @@
                         </div>
                         <div class="member_name text-center">
                             <div class="mamber_inner">
-                                <h4>Rala Emaia</h4>
-                                <p>Senior Director</p>
+                                <h4>drh. Sakinah Aselole</h4>
+                                <p>Dokter Hewan Umum</p>
                             </div>
                         </div>
                     </div>
@@ -324,8 +257,8 @@
                         </div>
                         <div class="member_name text-center">
                             <div class="mamber_inner">
-                                <h4>jhon Smith</h4>
-                                <p>Senior Director</p>
+                                <h4>drh. Mamat Sucipto</h4>
+                                <p>Dokter Hewan & Bedah</p>
                             </div>
                         </div>
                     </div>
@@ -337,8 +270,8 @@
                         </div>
                         <div class="member_name text-center">
                             <div class="mamber_inner">
-                                <h4>Rala Emaia</h4>
-                                <p>Senior Director</p>
+                                <h4>Ujang Dendeng</h4>
+                                <p>Groomer & Perawat Hewan</p>
                             </div>
                         </div>
                     </div>
@@ -348,25 +281,24 @@
     </div>
     <!-- team_area_end  -->
 
-    <div class="contact_anipat anipat_bg_1">
+    <div class="contact_anipat">
         <div class="container">
             <div class="row justify-content-center">
                 <div class="col-lg-8">
                     <div class="contact_text text-center">
                         <div class="section_title text-center">
-                            <h3>Why go with Anipat?</h3>
-                            <p>Because we know that even the best technology is only as good as the people
-                                behind it.
-                                24/7 tech support.</p>
+                            <h3>Kenapa Harus ke KHV Vet?</h3>
+                            <p>Karena anabul kesayanganmu berhak dapat perawatan terbaik dengan nyaman. Dokter
+                                berpengalaman, fasilitas nyaman, dan siap bantu kapan pun dibutuhkan.</p>
                         </div>
                         <div class="contact_btn d-flex align-items-center justify-content-center">
-                            <a href="#" class="boxed-btn4">Contact Us</a>
-                            <p>Or <a href="#"> +880 4664 216</a></p>
+                            <a href="{{ url('/login') }}" class="boxed-btn4">Contact Us</a>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
+    </div>
     </div>
 
     <!-- footer_start  -->
